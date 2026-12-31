@@ -1,0 +1,12 @@
+order_id,customer,city,order_date,product,quantity,price
+1001, ahmed ali ,cairo,2026-01-05,Keyboard,2,350
+1002,Sara Hassan,GIZA,05/01/2026,Mouse,1,150
+1002,Sara Hassan,GIZA,05/01/2026,Mouse,1,150
+1003,mona adel,Alex,2026-01-09,Monitor,1,"4,200"
+1004,Omar Samy,alexandria,2026/01/12,Keyboard,,350
+1005,,Cairo,2026-01-15,Headset,3,600
+1006,youssef nabil,  giza,20-01-2026,Mouse,-2,150
+1007,Nour Emad,Cairo,not available,Monitor,1,4200
+1008,khaled fathy,Mansoura,2026-02-02,Headset,2,
+1009,Laila Magdy,cairo ,11/02/2026,Keyboard,4,350 EGP
+1010,hany mostafa,,2026-02-18,Mouse,5,150
